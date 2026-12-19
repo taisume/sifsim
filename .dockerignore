@@ -1,0 +1,8 @@
+.git
+node_modules
+dist
+.vscode
+.superpowers
+*.log
+.env
+.env.*
