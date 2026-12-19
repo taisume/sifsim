@@ -2,6 +2,7 @@
 /node_modules
 /dist
 /docs
+/scripts
 sif-team-simulator.code-workspace
 
 # The project uses npm's package-lock.json; don't commit Bun's lockfile

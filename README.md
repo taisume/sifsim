@@ -1,8 +1,8 @@
 # SIF Team Simulator (fork)
 
-A fork of [NonSpicyBurrito's SIF Team Simulator](https://github.com/NonSpicyBurrito/sif-team-simulator).
-All credit goes to them. The site, the editor and the data are theirs, and the original is still up at
-[sif-team-simulator.pages.dev](https://sif-team-simulator.pages.dev).
+My dumb fork of [NonSpicyBurrito's SIF Team Simulator](https://github.com/NonSpicyBurrito/sif-team-simulator).
+All the credit goes to them for basically everything here. The site, the editor and the data are theirs, and the original is still up at
+[sif-team-simulator.pages.dev](https://sif-team-simulator.pages.dev). I only made some changes to the sim engine to make it a bit more faithful to the game :)
 
 ## What I changed
 
