@@ -1,0 +1,35 @@
+{
+    "env": {
+        "browser": true,
+        "node": true
+    },
+    "parser": "vue-eslint-parser",
+    "parserOptions": {
+        "parser": "@typescript-eslint/parser"
+    },
+    "plugins": [
+        "@typescript-eslint",
+        "tailwindcss",
+        "prettier"
+    ],
+    "extends": [
+        "eslint:recommended",
+        "plugin:@typescript-eslint/recommended",
+        "plugin:vue/vue3-recommended",
+        "plugin:tailwindcss/recommended",
+        "prettier"
+    ],
+    "globals": {
+        "VITE_APP_BRANCH": "readonly",
+        "VITE_APP_SHA1": "readonly",
+        "VITE_APP_BUILD_TIME": "readonly",
+        "VITE_APP_DIAGNOSTICS": "readonly",
+        "defineProps": "readonly",
+        "defineEmits": "readonly"
+    },
+    "rules": {
+        "prettier/prettier": "error",
+        "tailwindcss/classnames-order": "off",
+        "vue/multi-word-component-names": "off"
+    }
+}

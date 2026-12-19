@@ -1,0 +1,139 @@
+[
+  [
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "21",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "21",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "505",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "448",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Midi",
+        "Grand"
+      ],
+      "accessory": {
+        "id": "336",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3842,
+        "level": 500,
+        "sl": 8
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "441",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3842,
+        "level": 500,
+        "sl": 8
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "441",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 8
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "470",
+        "level": 8
+      }
+    },
+    {
+      "card": {
+        "id": 3893,
+        "level": 500,
+        "sl": 1
+      },
+      "sisNames": [
+        "Grand",
+        "Midi"
+      ],
+      "accessory": {
+        "id": "487",
+        "level": 8
+      }
+    }
+  ]
+]

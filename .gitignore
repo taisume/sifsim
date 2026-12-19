@@ -1,0 +1,21 @@
+/.vscode
+/node_modules
+/dist
+/docs
+sif-team-simulator.code-workspace
+
+# The project uses npm's package-lock.json; don't commit Bun's lockfile
+bun.lock
+bun.lockb
+
+# Local notes and working files from Claude Code
+/.superpowers/
+/docs/superpowers/
+
+# Logs, local env files, OS files
+*.log
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db

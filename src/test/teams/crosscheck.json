@@ -1,0 +1,741 @@
+[
+  {
+    "name": "saved Pure team, live 1161",
+    "chart": "Live_s0378.json",
+    "team": [
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "487",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "470",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3186,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "505",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3641,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "524",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "487",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 1578,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3186,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "336",
+          "level": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "saved Pure team, Garasu no Hanazono",
+    "chart": "Live_s0775.json",
+    "team": [
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "487",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "470",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3186,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "505",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3641,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "524",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "487",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 1578,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3186,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "520",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "336",
+          "level": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "5n team, Garasu no Hanazono",
+    "chart": "Live_s0775.json",
+    "team": [
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "21",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "21",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "505",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "448",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Midi",
+          "Grand"
+        ],
+        "accessory": {
+          "id": "336",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3842,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "441",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3842,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "441",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "470",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 3893,
+          "level": 500,
+          "sl": 1
+        },
+        "sisNames": [
+          "Grand",
+          "Midi"
+        ],
+        "accessory": {
+          "id": "487",
+          "level": 8
+        }
+      }
+    ]
+  },
+  {
+    "name": "Chain (Riko with Chika and You)",
+    "chart": "Live_s0775.json",
+    "team": [
+      {
+        "card": {
+          "id": 957,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1132,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1590,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1188,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1350,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1997,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1369,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1459,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1635,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      }
+    ]
+  },
+  {
+    "name": "Charge Spark (Shooting Star Medal)",
+    "chart": "Live_s0529.json",
+    "team": [
+      {
+        "card": {
+          "id": 426,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 1403,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 531,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 2034,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 3286,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": [],
+        "accessory": {
+          "id": "191",
+          "level": 8
+        }
+      },
+      {
+        "card": {
+          "id": 2406,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 720,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 2465,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 818,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      }
+    ]
+  },
+  {
+    "name": "time triggers",
+    "chart": "Live_s0775.json",
+    "team": [
+      {
+        "card": {
+          "id": 88,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 119,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 139,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 165,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 204,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 257,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 272,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 450,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 101,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      }
+    ]
+  },
+  {
+    "name": "Param Up for Lily White only",
+    "chart": "Live_s0775.json",
+    "team": [
+      {
+        "card": {
+          "id": 101,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 214,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 881,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 2544,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 450,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 88,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 165,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 204,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      },
+      {
+        "card": {
+          "id": 257,
+          "level": 500,
+          "sl": 8
+        },
+        "sisNames": []
+      }
+    ]
+  }
+]
