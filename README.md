@@ -8,5 +8,3 @@ All the credit goes to them for basically everything here. The site, the editor 
 
 I rewrote the scoring to follow the game's own code, so all the mechanics are closer to the actual game.
 Param Sync and Chain now work finally!!!
-
-The details are in [docs/scoring.md](docs/scoring.md).

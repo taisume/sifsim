@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-import About from './views/About.vue'
+import { defineAsyncComponent, ref } from 'vue'
 import Simulator from './views/Simulator.vue'
+
+const About = defineAsyncComponent(() => import('./views/About.vue'))
 
 const tabs = {
     Simulator,
